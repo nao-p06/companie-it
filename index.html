@@ -3,38 +3,31 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="CodeNest este un start-up IT din Cluj-Napoca care dezvolta site-uri, aplicatii mobile si solutii de securitate pentru afaceri mici si mijlocii.">
+        content="CodeNest este un start-up IT din Cluj-Napoca care dezvoltă site-uri, aplicații mobile și soluții de securitate pentru afaceri mici și mijlocii.">
     <meta name="keywords"
-        content="start-up IT, dezvoltare web, aplicatii mobile, securitate cibernetica, Cluj-Napoca, CodeNest">
+        content="start-up IT, dezvoltare web, aplicații mobile, securitate cibernetică, Cluj-Napoca, CodeNest">
     <meta name="author" content="Echipa CodeNest">
-
     <title>CodeNest - Start-up IT</title>
-
-   
-
-    <!-- Fonturi Google (au suport pentru diacritice: a, a, î, s, t) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Montserrat:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap"
         rel="stylesheet">
-
-    <!-- Bootstrap 5 si Bootstrap Icons -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-
-    <!-- Stilurile proprii -->
     <link href="css/style.css" rel="stylesheet">
 </head>
 
 <body>
-
-    <!-- ===================== MENIU DE NAVIGAtIE ===================== -->
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="meniuPrincipal">
         <div class="container">
-            
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo-codenest.png" alt="Logo CodeNest" width="36" height="36">
+                Code<span>Nest</span>
+            </a>
+
             <input type="checkbox" id="comutatorMeniu" class="comutator-meniu">
             <label for="comutatorMeniu" class="navbar-toggler" aria-label="Deschide meniul">
                 <span class="navbar-toggler-icon"></span>
@@ -42,22 +35,19 @@
 
             <div class="collapse navbar-collapse">
                 <ul class="navbar-nav ms-auto align-items-lg-center">
-                    <li class="nav-item"><a class="nav-link" href="#despre">Despre noi</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#servicii">Servicii</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#pachete">Pachete</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#portofoliu">Portofoliu</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#echipa">Echipa</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#proces">Cum lucram</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item"><a class="btn btn-outline-secondary" href="#despre">Despre noi</a></li>
+                    <li class="nav-item"><a class="btn btn-outline-secondary" href="#servicii">Servicii</a></li>
+                    <li class="nav-item"><a class="btn btn-outline-secondary" href="#pachete">Pachete</a></li>
+                    <li class="nav-item"><a class="btn btn-outline-secondary" href="#portofoliu">Portofoliu</a></li>
+                    <li class="nav-item"><a class="btn btn-outline-secondary" href="#echipa">Echipă</a></li>
+                    <li class="nav-item"><a class="btn btn-outline-secondary" href="#footer">Contact</a></li>
                 </ul>
             </div>
         </div>
     </nav>
 
-
-    <!-- ===================== HEADER - CARUSEL ===================== -->
     <header id="acasa">
-        <!-- caruselul se schimba singur prin animatie CSS (se opreste cand tii mouse-ul pe el) -->
+        
         <div id="caruselCodeNest" class="carousel">
 
             <div class="carousel-indicators" aria-hidden="true">
@@ -75,17 +65,17 @@
                     <div class="carousel-caption">
                         <h1>Ideile tale, făcute reale</h1>
                         <p>Creăm site-uri, aplicații și soluții digitale care să fie ușor de folosit.</p>
-                        <a href="#servicii" class="btn btn-outline-primary">Descopera serviciile</a>
+                        <a href="#servicii" class="btn btn-secondary">Descoperă serviciile</a>
                     </div>
                 </div>
 
                 <div class="carousel-item">
                     <img src="images/slide-echipa.jpg" class="d-block w-100"
-                        alt="Echipa CodeNest lucrand împreuna la o masa comuna">
+                        alt="Echipa noastră lucrează împreună la o masă comună">
                     <div class="carousel-caption">
                         <h2>Lucrăm împreună cu tine</h2>
                         <p>Ai un manager dedicat și o echipă disponibilă pe tot parcursul proiectului.</p>
-                        <a href="#echipa" class="btn btn-outline-primary">Cunoaste echipa</a>
+                        <a href="#echipa" class="btn btn-secondary">Cunoaște echipa</a>
                     </div>
                 </div>
 
@@ -94,27 +84,27 @@
                     <div class="carousel-caption">
                         <h2>Cod clar, gata de folosit</h2>
                         <p>Construim proiecte stabile și testăm totul înainte ca site-ul să fie lansat.</p>
-                        <a href="#portofoliu" class="btn btn-outline-primary">Vezi proiectele</a>
+                        <a href="#portofoliu" class="btn btn-secondary">Vezi proiectele</a>
                     </div>
                 </div>
 
                 <div class="carousel-item">
                     <img src="images/slide-startup.jpg" class="d-block w-100"
-                        alt="Schita a unui plan de start-up desenata langa un laptop">
+                        alt="Schiță a unui plan de start-up desenată lângă un laptop">
                     <div class="carousel-caption">
                         <h2>Ia afacerea ta online</h2>
                         <p>Începem cu ideea ta, apoi construim și lansăm prima versiune a produsului.</p>
-                        <a href="#proces" class="btn btn-outline-primary">Cum lucram</a>
+                        <a href="#despre" class="btn btn-secondary">Află mai multe</a>
                     </div>
                 </div>
 
                 <div class="carousel-item">
                     <img src="images/slide-birouri.jpg" class="d-block w-100"
-                        alt="Masa de lucru vazuta de sus, cu mai multe laptopuri si telefoane">
+                        alt="Masă de lucru văzută de sus, cu mai multe laptopuri și telefoane">
                     <div class="carousel-caption">
                         <h2>Oferte potrivite pentru afacerea ta</h2>
                         <p>Reducere de până la 20% la proiectele începute până la sfârșitul lunii.</p>
-                        <a href="#pachete" class="btn btn-outline-primary">Vezi pachetele</a>
+                        <a href="#pachete" class="btn btn-secondary">Vezi pachetele</a>
                     </div>
                 </div>
             </div>
@@ -124,31 +114,32 @@
 
 
     <main>
-
-        <!-- ===================== SECtIUNEA 1: DESPRE NOI (2 coloane) ===================== -->
         <section id="despre" class="sectiune">
             <div class="container">
                 <div class="row align-items-center g-5">
                     <div class="col-lg-6">
                         <span class="subtitlu">Despre noi</span>
-                        <h2>Un start-up mic, cu ambitii mari</h2>
+                        <h2>Un start-up mic, cu ambiții mari</h2>
                         <p>
                             <strong>CodeNest</strong> a pornit în 2022 dintr-un proiect de facultate al trei colegi
-                            de la Informatica. Ne-am dat seama ca multe afaceri locale au idei foarte bune, dar nu au
-                            pe cineva care sa le transforme în aplicatii simple si usor de folosit.
+                            de la Informatică. Ne-am dat seama că multe afaceri locale au idei foarte bune, dar nu au
+                            pe cineva care să le transforme în aplicații simple și ușor de folosit.
                         </p>
                         <p>
-                            Astazi suntem o echipa de 18 oameni care lucreaza din Cluj-Napoca pentru clienti din
-                            Romania si din alte sase tari europene. Ne place sa explicam lucrurile tehnice pe
-                            întelesul tuturor si sa livram la timp ce am promis.
+                            Astăzi suntem o echipă de 18 oameni care lucrează din Cluj-Napoca pentru clienți din
+                            România și din alte șase țări europene. Ne place să explicăm lucrurile tehnice pe
+                            înțelesul tuturor și să livrăm la timp ce am promis.
                         </p>
 
                         <h3 class="h5 mt-4">Valorile noastre</h3>
                         <ul class="lista-bife">
-                            <li><i class="bi bi-check-circle-fill"></i> Transparenta - stii mereu în ce stadiu este
+                            <li><img class="valoare-bifa" src="images/check-valorile-orange.png" alt=""
+                                    aria-hidden="true"> Transparență - știi mereu în ce stadiu este
                                 proiectul.</li>
-                            <li><i class="bi bi-check-circle-fill"></i> Calitate - testam totul înainte de lansare.</li>
-                            <li><i class="bi bi-check-circle-fill"></i> Curiozitate - învatam în fiecare saptamana ceva
+                            <li><img class="valoare-bifa" src="images/check-valorile-orange.png" alt=""
+                                    aria-hidden="true"> Calitate - testăm totul înainte de lansare.</li>
+                            <li><img class="valoare-bifa" src="images/check-valorile-orange.png" alt=""
+                                    aria-hidden="true"> Curiozitate - învățăm în fiecare săptămână ceva
                                 nou.</li>
                         </ul>
                     </div>
@@ -156,115 +147,108 @@
                     <div class="col-lg-6">
                         <div class="imagine-despre">
                             <img src="images/despre-echipa.jpg" class="img-fluid rounded-4 shadow"
-                                alt="Membrii echipei CodeNest discutand în jurul unui laptop">
+                                alt="Membrii echipei noastre discutând în jurul unui laptop">
 
-                    
+                  
                         </div>
                     </div>
                 </div>
 
-                <!-- statistici pe 4 coloane -->
-                <div class="row text-center mt-5 g-4">
-                    <div class="col-6 col-md-3">
-                        <div class="statistica">
-                            <p class="numar">120+</p>
-                            <p>proiecte livrate</p>
-                        </div>
-                    </div>
-                    <div class="col-6 col-md-3">
-                        <div class="statistica">
-                            <p class="numar">85+</p>
-                            <p>clienti multumiti</p>
-                        </div>
-                    </div>
-                    <div class="col-6 col-md-3">
-                        <div class="statistica">
-                            <p class="numar">18+</p>
-                            <p>membri în echipa</p>
-                        </div>
-                    </div>
-                    <div class="col-6 col-md-3">
-                        <div class="statistica">
-                            <p class="numar">7+</p>
-                            <p>tari în care lucram</p>
-                        </div>
-                    </div>
-                </div>
             </div>
         </section>
 
-
-        <!-- ===================== SECtIUNEA 2: SERVICII (3 coloane) ===================== -->
         <section id="servicii" class="sectiune fundal-deschis">
             <div class="container">
                 <div class="text-center mb-5">
                     <span class="subtitlu">Ce facem</span>
                     <h2>Serviciile noastre</h2>
                     <p class="col-lg-8 mx-auto">
-                        Acoperim tot drumul unui produs digital: de la prima discutie despre idee pana la
-                        mentenanta de dupa lansare.
+                        Acoperim tot drumul unui produs digital: de la prima discuție despre idee până la
+                        mentenanța de după lansare.
                     </p>
                 </div>
 
-                <div class="row g-4">
-                    <div class="col-md-6 col-lg-4">
-                        <div class="serviciu">
-                            <i class="bi bi-window-stack"></i>
-                            <h3>Dezvoltare web</h3>
-                            <p>Site-uri de prezentare, magazine online si aplicatii web rapide, adaptate pentru orice
+                <ul class="lista-servicii list-unstyled">
+                    <li>
+                        <details class="serviciu">
+                            <summary>
+                                <div class="serviciu-titlu">
+                                    <img class="serviciu-logo" src="images/service-web-development.png" alt="">
+                                    <h3>Dezvoltare web</h3>
+                                </div>
+                            </summary>
+                            <p>Site-uri de prezentare, magazine online și aplicații web rapide, adaptate pentru orice
                                 ecran.</p>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4">
-                        <div class="serviciu">
-                            <i class="bi bi-phone"></i>
-                            <h3>Aplicatii mobile</h3>
-                            <p>Aplicatii pentru Android si iOS, cu interfete simple, placute si usor de folosit.</p>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4">
-                        <div class="serviciu">
-                            <i class="bi bi-cloud-check"></i>
-                            <h3>Solutii cloud</h3>
-                            <p>Mutam aplicatiile tale în cloud si ne asiguram ca functioneaza non-stop, fara griji.</p>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4">
-                        <div class="serviciu">
-                            <i class="bi bi-shield-lock"></i>
-                            <h3>Securitate cibernetica</h3>
-                            <p>Audit de securitate, teste de penetrare si instruirea angajatilor pentru a evita
+                        </details>
+                    </li>
+                    <li>
+                        <details class="serviciu">
+                            <summary>
+                                <div class="serviciu-titlu">
+                                    <img class="serviciu-logo" src="images/service-mobile-apps.png" alt="">
+                                    <h3>Aplicații mobile</h3>
+                                </div>
+                            </summary>
+                            <p>Aplicații pentru Android și iOS, cu interfețe simple, plăcute și ușor de folosit.</p>
+                        </details>
+                    </li>
+                    <li>
+                        <details class="serviciu">
+                            <summary>
+                                <div class="serviciu-titlu">
+                                    <img class="serviciu-logo" src="images/service-cloud.png" alt="">
+                                    <h3>Soluții cloud</h3>
+                                </div>
+                            </summary>
+                            <p>Mutăm aplicațiile tale în cloud și ne asigurăm că funcționează non-stop, fără griji.</p>
+                        </details>
+                    </li>
+                    <li>
+                        <details class="serviciu">
+                            <summary>
+                                <div class="serviciu-titlu">
+                                    <img class="serviciu-logo" src="images/service-cybersecurity.png" alt="">
+                                    <h3>Securitate cibernetică</h3>
+                                </div>
+                            </summary>
+                            <p>Audit de securitate, teste de penetrare și instruirea angajaților pentru a evita
                                 atacurile.</p>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4">
-                        <div class="serviciu">
-                            <i class="bi bi-bar-chart-line"></i>
-                            <h3>Analiza de date</h3>
-                            <p>Rapoarte si grafice interactive care te ajuta sa iei decizii pe baza cifrelor reale.</p>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4">
-                        <div class="serviciu">
-                            <i class="bi bi-palette"></i>
-                            <h3>Design UI/UX</h3>
-                            <p>Machete, prototipuri si identitate vizuala care fac produsul tau usor de recunoscut.</p>
-                        </div>
-                    </div>
-                </div>
+                        </details>
+                    </li>
+                    <li>
+                        <details class="serviciu">
+                            <summary>
+                                <div class="serviciu-titlu">
+                                    <img class="serviciu-logo" src="images/service-data-analysis.png" alt="">
+                                    <h3>Analiză de date</h3>
+                                </div>
+                            </summary>
+                            <p>Rapoarte și grafice interactive care te ajută să iei decizii pe baza cifrelor reale.</p>
+                        </details>
+                    </li>
+                    <li>
+                        <details class="serviciu">
+                            <summary>
+                                <div class="serviciu-titlu">
+                                    <img class="serviciu-logo" src="images/service-uiux-design.png" alt="">
+                                    <h3>Design UI/UX</h3>
+                                </div>
+                            </summary>
+                            <p>Machete, prototipuri și identitate vizuală care fac produsul tău ușor de recunoscut.</p>
+                        </details>
+                    </li>
+                </ul>
             </div>
         </section>
-
-
-        <!-- ===================== SECtIUNEA 3: PACHETE (4 carduri cu badge) ===================== -->
+       
         <section id="pachete" class="sectiune">
             <div class="container">
                 <div class="text-center mb-5">
-                    <span class="subtitlu">Preturi</span>
-                    <h2>Pachete si oferte speciale</h2>
+                    <span class="subtitlu">Prețuri</span>
+                    <h2>Pachete și oferte speciale</h2>
                     <p class="col-lg-8 mx-auto">
-                        Am pregatit patru pachete de pornire pentru afacerile care vor sa intre rapid în mediul
-                        online. Preturile sunt orientative si se pot adapta fiecarui proiect.
+                        Am pregătit patru pachete de pornire pentru afacerile care vor să intre rapid în mediul
+                        online. Prețurile sunt orientative și se pot adapta fiecărui proiect.
                     </p>
                 </div>
 
@@ -273,21 +257,21 @@
                         <div class="card card-pachet h-100">
                             <div class="position-relative">
                                 <img src="images/oferta-web.jpg" class="card-img-top"
-                                    alt="Site web afisat pe o tableta si pe un telefon">
+                                    alt="Site web afișat pe o tabletă și pe un telefon">
                                 <span class="badge text-bg-danger position-absolute top-0 start-0 m-3">-20%
-                                    oferta</span>
+                                    ofertă</span>
                             </div>
                             <div class="card-body">
                                 <h3 class="card-title h5">Site de prezentare</h3>
-                                <p class="tip-serviciu"><i class="bi bi-tag"></i> Serviciu: dezvoltare web</p>
-                                <p class="card-text">Pana la 6 pagini, design responsive, formular de contact si
-                                    optimizare SEO de baza.</p>
+                                <p class="tip-serviciu">Serviciu: dezvoltare web</p>
+                                <p class="card-text">Până la 6 pagini, design responsive, formular de contact și
+                                    optimizare SEO de bază.</p>
                             </div>
                             <div class="card-footer">
                                 <p class="pret">
                                     <del>1.500 €</del> 1.200 € <small>/ proiect</small>
                                 </p>
-                                <span class="badge text-bg-success"><i class="bi bi-check2"></i> Disponibil</span>
+                                <span class="badge text-bg-success">Disponibil</span>
                             </div>
                         </div>
                     </div>
@@ -296,19 +280,18 @@
                         <div class="card card-pachet h-100">
                             <div class="position-relative">
                                 <img src="images/oferta-mobil.jpg" class="card-img-top"
-                                    alt="Telefon mobil cu o aplicatie colorata pe ecran">
-                                <span class="badge text-bg-primary position-absolute top-0 start-0 m-3">Nou</span>
+                                    alt="Telefon mobil cu o aplicație colorată pe ecran">
+                                <span class="badge text-bg-danger position-absolute top-0 start-0 m-3">Nou</span>
                             </div>
                             <div class="card-body">
-                                <h3 class="card-title h5">Aplicatie mobila</h3>
-                                <p class="tip-serviciu"><i class="bi bi-tag"></i> Serviciu: Android si iOS</p>
-                                <p class="card-text">Aplicatie cu cont de utilizator, notificari si panou de
+                                <h3 class="card-title h5">Aplicație mobilă</h3>
+                                <p class="tip-serviciu">Serviciu: Android și iOS</p>
+                                <p class="card-text">Aplicație cu cont de utilizator, notificări și panou de
                                     administrare simplu.</p>
                             </div>
                             <div class="card-footer">
                                 <p class="pret">4.500 € <small>/ proiect</small></p>
-                                <span class="badge text-bg-warning"><i class="bi bi-hourglass-split"></i> 2 locuri
-                                    ramase</span>
+                                <span class="badge text-bg-success">2 locuri rămase</span>
                             </div>
                         </div>
                     </div>
@@ -317,18 +300,18 @@
                         <div class="card card-pachet h-100">
                             <div class="position-relative">
                                 <img src="images/oferta-date.jpg" class="card-img-top"
-                                    alt="Om de afaceri analizand grafice pe o tableta">
-                                <span class="badge text-bg-info position-absolute top-0 start-0 m-3">Popular</span>
+                                    alt="Om de afaceri analizând grafice pe o tabletă">
+                                <span class="badge text-bg-danger position-absolute top-0 start-0 m-3">Popular</span>
                             </div>
                             <div class="card-body">
-                                <h3 class="card-title h5">Consultanta si date</h3>
-                                <p class="tip-serviciu"><i class="bi bi-tag"></i> Serviciu: analiza de date</p>
-                                <p class="card-text">sedinte cu un specialist si un raport lunar cu grafice despre
+                                <h3 class="card-title h5">Consultanță și date</h3>
+                                <p class="tip-serviciu">Serviciu: analiză de date</p>
+                                <p class="card-text">Ședințe cu un specialist și un raport lunar cu grafice despre
                                     afacerea ta.</p>
                             </div>
                             <div class="card-footer">
-                                <p class="pret">60 € <small>/ ora</small></p>
-                                <span class="badge text-bg-success"><i class="bi bi-check2"></i> Disponibil</span>
+                                <p class="pret">60 € <small>/ oră</small></p>
+                                <span class="badge text-bg-success">Disponibil</span>
                             </div>
                         </div>
                     </div>
@@ -337,114 +320,90 @@
                         <div class="card card-pachet h-100">
                             <div class="position-relative">
                                 <img src="images/oferta-securitate.jpg" class="card-img-top"
-                                    alt="Cursor de mouse deasupra cuvantului Security pe un ecran">
-                                <span class="badge text-bg-dark position-absolute top-0 start-0 m-3">Abonament</span>
+                                    alt="Cursor de mouse deasupra cuvântului Security pe un ecran">
+                                <span class="badge text-bg-danger position-absolute top-0 start-0 m-3">Abonament</span>
                             </div>
                             <div class="card-body">
                                 <h3 class="card-title h5">Audit de securitate</h3>
-                                <p class="tip-serviciu"><i class="bi bi-tag"></i> Serviciu: securitate cibernetica</p>
-                                <p class="card-text">Verificare lunara a serverelor, copii de siguranta si raport de
-                                    vulnerabilitati.</p>
+                                <p class="tip-serviciu">Serviciu: securitate cibernetică</p>
+                                <p class="card-text">Verificare lunară a serverelor, copii de siguranță și raport de
+                                    vulnerabilități.</p>
                             </div>
                             <div class="card-footer">
-                                <p class="pret">250 € <small>/ luna</small></p>
-                                <span class="badge text-bg-secondary"><i class="bi bi-calendar-event"></i> Din
-                                    ianuarie</span>
+                                <p class="pret">250 € <small>/ lună</small></p>
+                                <span class="badge text-bg-success">Din ianuarie</span>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-
-
-        <!-- ===================== SECtIUNEA 4: PORTOFOLIU (3 coloane) ===================== -->
+        
         <section id="portofoliu" class="sectiune fundal-deschis">
             <div class="container">
                 <div class="text-center mb-5">
                     <span class="subtitlu">Portofoliu</span>
-                    <h2>Proiecte de care suntem mandri</h2>
+                    <h2>Proiecte de care suntem mândri</h2>
                     <p class="col-lg-8 mx-auto">
-                        Cateva dintre produsele lansate în ultimii doi ani. Treci cu mouse-ul peste o imagine
-                        pentru a afla mai multe.
+                        Câteva dintre produsele lansate în ultimii doi ani.
                     </p>
                 </div>
 
-                <div class="row g-4">
-                    <div class="col-sm-6 col-lg-4">
-                        <figure class="proiect">
-                            <img src="images/proiect-1.jpg" class="img-fluid"
-                                alt="Site al unei galerii de arta afisat pe un monitor">
-                            <figcaption>
-                                <h3>ArtGallery Online</h3>
-                                <p>Platforma web pentru o galerie de arta</p>
-                            </figcaption>
-                        </figure>
-                    </div>
-                    <div class="col-sm-6 col-lg-4">
-                        <figure class="proiect">
-                            <img src="images/proiect-2.jpg" class="img-fluid"
-                                alt="Aplicatie pentru o florarie afisata pe o tableta">
-                            <figcaption>
-                                <h3>Floria</h3>
-                                <p>Aplicatie de comenzi pentru o florarie</p>
-                            </figcaption>
-                        </figure>
-                    </div>
-                    <div class="col-sm-6 col-lg-4">
-                        <figure class="proiect">
-                            <img src="images/proiect-3.jpg" class="img-fluid"
-                                alt="Birou alb cu un calculator iMac si accesorii">
-                            <figcaption>
-                                <h3>Studio Alb</h3>
-                                <p>Identitate vizuala si site de prezentare</p>
-                            </figcaption>
-                        </figure>
-                    </div>
-                    <div class="col-sm-6 col-lg-4">
-                        <figure class="proiect">
-                            <img src="images/proiect-4.jpg" class="img-fluid"
-                                alt="Persoana folosind un ceas inteligent">
-                            <figcaption>
-                                <h3>FitPuls</h3>
-                                <p>Aplicatie pentru ceas inteligent</p>
-                            </figcaption>
-                        </figure>
-                    </div>
-                    <div class="col-sm-6 col-lg-4">
-                        <figure class="proiect">
-                            <img src="images/proiect-5.jpg" class="img-fluid"
-                                alt="Mana tinand un telefon mobil pe fundal închis">
-                            <figcaption>
-                                <h3>LivrareRapida</h3>
-                                <p>Aplicatie mobila pentru livrari în oras</p>
-                            </figcaption>
-                        </figure>
-                    </div>
-                    <div class="col-sm-6 col-lg-4">
-                        <figure class="proiect">
-                            <img src="images/proiect-6.jpg" class="img-fluid"
-                                alt="Laptop si o ceasca de cafea pe o masa de lemn">
-                            <figcaption>
-                                <h3>Cafeneaua Boema</h3>
-                                <p>Panou de administrare pentru comenzi</p>
-                            </figcaption>
-                        </figure>
-                    </div>
-                </div>
+                <ul class="lista-proiecte list-unstyled">
+                    <li class="proiect">
+                        <img src="images/proiect-1.jpg" alt="Site al unei galerii de artă afișat pe un monitor">
+                        <div>
+                            <h3>ArtGallery Online</h3>
+                            <p>Platformă web pentru o galerie de artă</p>
+                        </div>
+                    </li>
+                    <li class="proiect">
+                        <img src="images/proiect-2.jpg" alt="Aplicație pentru o florărie afișată pe o tabletă">
+                        <div>
+                            <h3>Floria</h3>
+                            <p>Aplicație de comenzi pentru o florărie</p>
+                        </div>
+                    </li>
+                    <li class="proiect">
+                        <img src="images/proiect-3.jpg" alt="Birou alb cu un calculator iMac și accesorii">
+                        <div>
+                            <h3>Studio Alb</h3>
+                            <p>Identitate vizuală și site de prezentare</p>
+                        </div>
+                    </li>
+                    <li class="proiect">
+                        <img src="images/proiect-4.jpg" alt="Persoană folosind un ceas inteligent">
+                        <div>
+                            <h3>FitPuls</h3>
+                            <p>Aplicație pentru ceas inteligent</p>
+                        </div>
+                    </li>
+                    <li class="proiect">
+                        <img src="images/proiect-5.jpg" alt="Mână ținând un telefon mobil pe fundal închis">
+                        <div>
+                            <h3>LivrareRapidă</h3>
+                            <p>Aplicație mobilă pentru livrări în oraș</p>
+                        </div>
+                    </li>
+                    <li class="proiect">
+                        <img src="images/proiect-6.jpg" alt="Laptop și o ceașcă de cafea pe o masă de lemn">
+                        <div>
+                            <h3>Cafeneaua Boema</h3>
+                            <p>Panou de administrare pentru comenzi</p>
+                        </div>
+                    </li>
+                </ul>
             </div>
         </section>
-
-
-        <!-- ===================== SECtIUNEA 5: ECHIPA (4 coloane) ===================== -->
+        
         <section id="echipa" class="sectiune">
             <div class="container">
                 <div class="text-center mb-5">
                     <span class="subtitlu">Oamenii din spatele codului</span>
                     <h2>Echipa CodeNest</h2>
                     <p class="col-lg-8 mx-auto">
-                        Suntem programatori, designeri si oameni de business care au în comun aceeasi pasiune:
-                        tehnologia folosita ca sa usureze viata oamenilor.
+                        Suntem programatori, designeri și oameni de business care au în comun aceeași pasiune:
+                        tehnologia folosită ca să ușureze viața oamenilor.
                     </p>
                 </div>
 
@@ -452,186 +411,61 @@
                     <div class="col-sm-6 col-lg-3">
                         <div class="membru">
                             <img src="images/echipa-1.jpg" class="img-fluid"
-                                alt="Portretul lui Andrei Muresan, fondator CodeNest">
-                            <h3>Andrei Muresan</h3>
+                                alt="Portretul lui Dumitru Ionescu, fondator CodeNest">
+                            <h3>Dumitru Ionescu</h3>
                             <p class="rol">Fondator & CEO</p>
-                            <p>Se ocupa de relatia cu clientii si de strategia companiei.</p>
+                            <p>Se ocupă de relația cu clienții și de strategia companiei, este marele autor al startup-ului.</p>
                         </div>
                     </div>
                     <div class="col-sm-6 col-lg-3">
                         <div class="membru">
                             <img src="images/echipa-2.jpg" class="img-fluid"
-                                alt="Portretul Ioanei Pop, manager de proiect">
-                            <h3>Ioana Pop</h3>
+                                alt="Portretul lui Letiția Teodoroiu, manager de proiect">
+                            <h3>Letiția Teodoroiu</h3>
                             <p class="rol">Project Manager</p>
-                            <p>tine echipa organizata si se asigura ca termenele sunt respectate.</p>
+                            <p>Ține echipa organizată și se asigură că termenele sunt respectate, vrea ca vocea ei sa fie auzită mereu.</p>
                         </div>
                     </div>
                     <div class="col-sm-6 col-lg-3">
                         <div class="membru">
                             <img src="images/echipa-3.jpg" class="img-fluid"
-                                alt="Portretul lui Radu Ionescu tinand un biletel cu cuvantul CODE">
-                            <h3>Radu Ionescu</h3>
+                                alt="Portretul lui Gheorghe Vasile, lead developer">
+                            <h3>Gheorghe Vasile</h3>
                             <p class="rol">Lead Developer</p>
-                            <p>Scrie cod de dimineata pana seara si viseaza în JavaScript.</p>
+                            <p>Moldovean care scrie cod de dimineață până seara și visează bonsai în JavaScript.</p>
                         </div>
                     </div>
                     <div class="col-sm-6 col-lg-3">
                         <div class="membru">
                             <img src="images/echipa-4.jpg" class="img-fluid"
-                                alt="Portretul lui Mihai Stan lucrand la calculator">
-                            <h3>Mihai Stan</h3>
+                                alt="Portretul lui Karol Levente, specialist securitate">
+                            <h3>Karol Levente</h3>
                             <p class="rol">Specialist securitate</p>
-                            <p>Gaseste problemele de securitate înainte sa le gaseasca altcineva.</p>
+                            <p>Caută și găsește problemele de securitate înainte să le găsească altcineva, are grijă de ele ca și de propriul fiu.</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-
-
-        <!-- ===================== SECtIUNEA 6: CUM LUCRaM (2 coloane) ===================== -->
-        <section id="proces" class="sectiune fundal-deschis">
-            <div class="container">
-                <div class="row align-items-center g-5">
-                    <div class="col-lg-5 order-lg-2">
-                        <img src="images/proces.jpg" class="img-fluid rounded-4 shadow"
-                            alt="Planificarea unui proiect pe un panou cu schite si fire colorate">
-                    </div>
-
-                    <div class="col-lg-7 order-lg-1">
-                        <span class="subtitlu">Procesul nostru</span>
-                        <h2>Cum lucram, pas cu pas</h2>
-                        <p>
-                            Folosim o metoda de lucru agila, împartita în etape scurte. Asa poti vedea progresul
-                            în fiecare saptamana si poti cere modificari din timp.
-                        </p>
-
-                        <ol class="pasi">
-                            <li>
-                                <h3>Cercetare</h3>
-                                <p>Discutam despre afacerea ta, despre clienti si despre concurenta.</p>
-                            </li>
-                            <li>
-                                <h3>Idei si prototip</h3>
-                                <p>Desenam primele machete si construim un prototip pe care îl poti testa.</p>
-                            </li>
-                            <li>
-                                <h3>Dezvoltare</h3>
-                                <p>Scriem codul în sprinturi de doua saptamani, cu o demonstratie la final.</p>
-                            </li>
-                            <li>
-                                <h3>Lansare si suport</h3>
-                                <p>Publicam produsul si ramanem alaturi de tine pentru actualizari.</p>
-                            </li>
-                        </ol>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-        <!-- ===================== BANDA CARIERE ===================== -->
+        
         <section id="cariere" class="banda-cariere">
             <div class="container text-center">
-                <h2>Vrei sa faci parte din echipa?</h2>
-                <p>Cautam studenti si absolventi pasionati de programare pentru stagii platite de vara.</p>
-                <a href="#contact" class="btn btn-outline-light">Trimite-ne CV-ul</a>
+                <h2>Vrei să faci parte din echipă?</h2>
+                <p>Căutăm studenți și absolvenți pasionați de programare pentru stagii plătite de vară.</p>
+                <a href="#footer" class="btn btn-secondary">Contactează-ne</a>
             </div>
         </section>
-
-
-        <!-- ===================== SECtIUNEA 7: CONTACT (2 coloane) ===================== -->
-        <section id="contact" class="sectiune">
-            <div class="container">
-                <div class="text-center mb-5">
-                    <span class="subtitlu">Hai sa vorbim</span>
-                    <h2>Contacteaza-ne</h2>
-                    <p class="col-lg-8 mx-auto">
-                        Ai o idee de proiect sau doar o întrebare? Scrie-ne si îti raspundem în cel mult
-                        24 de ore lucratoare.
-                    </p>
-                </div>
-
-                <div class="row g-5">
-                    <div class="col-lg-5">
-                        <div class="info-contact">
-                            <h3 class="h5">Date de contact</h3>
-                            <p><i class="bi bi-geo-alt"></i> Str. Memorandumului nr. 28, Cluj-Napoca</p>
-                            <p><i class="bi bi-telephone"></i> <a href="tel:+40740123456">+40 740 123 456</a></p>
-                            <p><i class="bi bi-envelope"></i> <a href="mailto:contact@CodeNest.ro">contact@CodeNest.ro</a>
-                            </p>
-                            <p><i class="bi bi-clock"></i> Luni - Vineri, 09:00 - 18:00</p>
-
-                            <h3 class="h5 mt-4">Întrebari frecvente</h3>
-                            <details class="intrebare">
-                                <summary>Cat dureaza un site de prezentare?</summary>
-                                <p>De obicei între 3 si 5 saptamani, în functie de numarul de pagini.</p>
-                            </details>
-                            <details class="intrebare">
-                                <summary>Oferiti si gazduire?</summary>
-                                <p>Da, primul an de gazduire este inclus în toate pachetele web.</p>
-                            </details>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-7">
-                        <form class="formular" action="mailto:contact@CodeNest.ro" method="post" enctype="text/plain">
-                            <div class="row g-3">
-                                <div class="col-md-6">
-                                    <label for="nume" class="form-label">Nume si prenume</label>
-                                    <input type="text" class="form-control" id="nume" name="nume"
-                                        placeholder="Ex: Maria Popescu" required>
-                                </div>
-                                <div class="col-md-6">
-                                    <label for="email" class="form-label">Adresa de e-mail</label>
-                                    <input type="email" class="form-control" id="email" name="email"
-                                        placeholder="nume@exemplu.ro" required>
-                                </div>
-                                <div class="col-12">
-                                    <label for="serviciu" class="form-label">Serviciul dorit</label>
-                                    <select class="form-select" id="serviciu" name="serviciu">
-                                        <option>Site de prezentare</option>
-                                        <option>Aplicatie mobila</option>
-                                        <option>Consultanta si date</option>
-                                        <option>Audit de securitate</option>
-                                        <option>Stagiu / angajare</option>
-                                    </select>
-                                </div>
-                                <div class="col-12">
-                                    <label for="mesaj" class="form-label">Mesaj</label>
-                                    <textarea class="form-control" id="mesaj" name="mesaj" rows="5" minlength="10"
-                                        required></textarea>
-                                </div>
-                                <div class="col-12">
-                                    <button type="submit" class="btn btn-primary w-100">
-                                        <i class="bi bi-send"></i> Trimite mesajul
-                                    </button>
-                                </div>
-                            </div>
-                            <p class="nota-formular">
-                                <i class="bi bi-info-circle"></i> Toate campurile sunt obligatorii. Mesajul se va
-                                deschide în aplicatia ta de e-mail.
-                            </p>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </section>
-
     </main>
 
-
-    <!-- ===================== FOOTER ===================== -->
-    <footer class="subsol">
+    <footer id="footer" class="subsol">
         <div class="container">
             <div class="row g-4">
                 <div class="col-md-4">
                     <a class="navbar-brand" href="index.html">
-                        <img src="images/logo-novacod-symbol.png" alt="Logo NovaCod" width="32" height="32">
-                        Nova<span>Cod</span>
+                        <img src="images/logo-codenest.png" alt="Logo CodeNest" width="32" height="32">
+                        Code<span>Nest</span>
                     </a>
-                    <p class="mt-3">Start-up IT care construieste site-uri, aplicatii si solutii cloud pentru afaceri
+                    <p class="mt-3">Start-up IT care construiește site-uri, aplicații și soluții cloud pentru afaceri
                         curajoase.</p>
                 </div>
 
@@ -640,22 +474,22 @@
                     <ul class="list-unstyled">
                         <li><i class="bi bi-geo-alt"></i> Str. Memorandumului nr. 28, Cluj-Napoca</li>
                         <li><i class="bi bi-telephone"></i> <a href="tel:+40740123456">+40 740 123 456</a></li>
-                        <li><i class="bi bi-envelope"></i> <a href="mailto:contact@CodeNest.ro">contact@CodeNest.ro</a>
+                        <li><i class="bi bi-envelope"></i> <a href="mailto:contact@codenest.ro">contact@codenest.ro</a>
                         </li>
                     </ul>
                 </div>
 
                 <div class="col-6 col-md-4">
-                    <h2 class="h6">Urmareste-ne</h2>
+                    <h2 class="h6">Urmărește-ne</h2>
                     <div class="social">
-                        <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i
-                                class="bi bi-facebook"></i></a>
-                        <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i
-                                class="bi bi-instagram"></i></a>
-                        <a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i
-                                class="bi bi-linkedin"></i></a>
-                        <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub"><i
-                                class="bi bi-github"></i></a>
+                        <a class="btn btn-outline-secondary" href="https://www.facebook.com" target="_blank"
+                            rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a class="btn btn-outline-secondary" href="https://www.instagram.com" target="_blank"
+                            rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a class="btn btn-outline-secondary" href="https://www.linkedin.com" target="_blank"
+                            rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a class="btn btn-outline-secondary" href="https://github.com/nao-p06" target="_blank"
+                            rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
                     </div>
                 </div>
             </div>
@@ -664,9 +498,6 @@
             <p class="text-center mb-0">&copy; 2026 CodeNest S.R.L. Toate drepturile rezervate.</p>
         </div>
     </footer>
-
-    <!-- buton „înapoi sus” -->
-    <a href="#acasa" class="buton-sus" aria-label="Înapoi sus"><i class="bi bi-arrow-up"></i></a>
 </body>
 
 </html>

@@ -1,16 +1,10 @@
-/* =========================================================
-   CodeNest – stiluri proprii
-   Culorile principale sunt definite o singura data, mai jos.
-   ========================================================= */
-   /*variabile globale*/
-:root {
-    --culoare-principala: #5b4bdb;
-    --culoare-accent: #00c2a8;
-    --culoare-inchisa: #14122b;
-    --gradient: linear-gradient(135deg, #5b4bdb, #0aac97);
-}
 
-/* ---------- Generale ---------- */
+:root {
+    --culoare-accent: #b94f24;
+    --culoare-accent-deschisa: #f28a55;
+    --culoare-inchisa: #14122b;
+    --culoare-fundal: #fffdf3;
+}
 
 html {
     scroll-padding-top: 70px; /* ca titlurile sa nu fie acoperite de meniu */
@@ -20,6 +14,7 @@ body {
     font-family: "Source Sans 3", sans-serif;
     font-size: 1.05rem;
     line-height: 1.7;
+    background-color: var(--culoare-fundal);
 }
 
 h1, h2, h3, h4, h5, h6,
@@ -33,32 +28,36 @@ h1, h2, h3, h4, h5, h6,
 }
 
 .sectiune h2 {
+    font-family: "Bree Serif", Georgia, serif;
+    font-weight: 400;
     font-size: 2.2rem;
     margin-bottom: 1rem;
 }
 
+.banda-cariere h2 {
+    font-family: "Bree Serif", Georgia, serif;
+    font-weight: 400;
+}
+
 .fundal-deschis {
-    background-color: var(--bs-tertiary-bg);
+    background-color: var(--culoare-fundal);
 }
 
 .subtitlu {
     display: inline-block;
     margin-bottom: 0.5rem;
-    font-size: 0.85rem;
-    font-weight: 600;
-    letter-spacing: 2px;
+    font-family: "Bree Serif", Georgia, serif;
+    font-size: 1rem;
+    font-weight: 400;
     text-transform: uppercase;
     color: var(--culoare-accent);
 }
-
-/* ---------- Meniu ---------- */
 
 #meniuPrincipal {
     background-color: rgba(20, 18, 43, 0.92);
     backdrop-filter: blur(8px);
 }
 
-/* checkbox-ul care deschide meniul pe mobil nu se vede */
 .comutator-meniu {
     display: none;
 }
@@ -67,29 +66,19 @@ h1, h2, h3, h4, h5, h6,
     cursor: pointer;
 }
 
-/* cand checkbox-ul este bifat (s-a apasat pe label), meniul se afiseaza */
 .comutator-meniu:checked ~ .navbar-collapse {
     display: block;
 }
 
 .navbar-brand span {
-    color: var(--culoare-accent);
+    color: var(--culoare-accent-deschisa);
 }
 
 .navbar-brand img {
     margin-right: 4px;
     vertical-align: -9px;
+    filter: brightness(0) invert(1);
 }
-
-.navbar .nav-link {
-    font-weight: 600;
-}
-
-.navbar .nav-link:hover {
-    color: var(--culoare-accent);
-}
-
-/* ---------- Carusel ---------- */
 
 #caruselCodeNest .carousel-inner {
     background-color: var(--culoare-inchisa);
@@ -98,11 +87,6 @@ h1, h2, h3, h4, h5, h6,
     max-height: 860px;
 }
 
-/*
-   Toate slide-urile stau unul peste altul si sunt invizibile.
-   Fiecare apare pe rand prin animatia "schimbaSlide":
-   5 slide-uri x 5 secunde = 25 de secunde pentru un ciclu complet.
-*/
 #caruselCodeNest .carousel-item {
     display: block;
     position: absolute;
@@ -115,7 +99,6 @@ h1, h2, h3, h4, h5, h6,
     animation: schimbaSlide 25s infinite;
 }
 
-/* primul slide porneste direct vizibil (intarziere negativa = animatia e deja inceputa) */
 #caruselCodeNest .carousel-item:nth-child(1) {
     animation-delay: -1s;
 }
@@ -136,7 +119,6 @@ h1, h2, h3, h4, h5, h6,
     animation-delay: 19s;
 }
 
-/* 25s x 20% = 5 secunde pentru fiecare slide */
 @keyframes schimbaSlide {
     0% {
         opacity: 0;
@@ -160,7 +142,6 @@ h1, h2, h3, h4, h5, h6,
     }
 }
 
-/* cand tii mouse-ul pe carusel, animatia se opreste */
 #caruselCodeNest:hover .carousel-item,
 #caruselCodeNest:hover .carousel-indicators span {
     animation-play-state: paused;
@@ -171,7 +152,6 @@ h1, h2, h3, h4, h5, h6,
     object-fit: cover;
 }
 
-/* strat întunecat peste imagine, ca textul sa fie lizibil */
 #caruselCodeNest .carousel-item::after {
     content: "";
     position: absolute;
@@ -200,6 +180,11 @@ h1, h2, h3, h4, h5, h6,
 #caruselCodeNest .carousel-caption p {
     font-size: 1.2rem;
     margin-bottom: 1.8rem;
+}
+
+#caruselCodeNest .carousel-caption p,
+.banda-cariere p {
+    color: var(--culoare-accent-deschisa);
 }
 
 .eticheta-slide {
@@ -258,81 +243,86 @@ h1, h2, h3, h4, h5, h6,
     }
 }
 
-/* ---------- Despre noi ---------- */
-
 .lista-bife {
     list-style: none;
     padding-left: 0;
 }
 
-.lista-bife i {
-    color: var(--culoare-accent);
-    margin-right: 6px;
+.lista-bife li {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.valoare-bifa {
+    flex: 0 0 24px;
+    width: 24px;
+    height: 24px;
+    margin-top: 0.1em;
+    object-fit: contain;
 }
 
 .imagine-despre {
     position: relative;
 }
 
-.statistica {
-    padding: 25px 10px;
-    border-radius: 16px;
-    background-color: var(--bs-tertiary-bg);
+
+.lista-servicii {
+    max-width: 900px;
+    margin: 0 auto;
+    border-top: 2px solid var(--culoare-contur);
 }
 
-.statistica .numar {
-    margin-bottom: 0;
-    font-family: "Montserrat", sans-serif;
-    font-size: 2.6rem;
-    font-weight: 800;
-    background: var(--gradient);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
+.lista-servicii > li {
+    border-bottom: 2px solid var(--culoare-contur);
 }
-
-.statistica p:last-child {
-    margin-bottom: 0;
-}
-
-/* ---------- Servicii ---------- */
 
 .serviciu {
-    height: 100%;
-    padding: 30px;
-    border-radius: 16px;
-    background-color: var(--bs-body-bg);
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
-    transition: transform 0.3s;
+    padding: 18px 12px;
 }
 
-.serviciu:hover {
-    transform: translateY(-8px);
+.serviciu summary {
+    cursor: pointer;
 }
 
-.serviciu i {
-    display: inline-block;
-    margin-bottom: 15px;
-    font-size: 2.4rem;
-    color: var(--culoare-principala);
+.serviciu summary .serviciu-titlu {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.serviciu summary h3 {
+    margin-bottom: 0;
+    color: var(--culoare-accent);
+}
+
+.serviciu[open] summary {
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--bs-border-color);
+}
+
+.serviciu-logo {
+    width: 36px;
+    height: 36px;
+    flex: 0 0 36px;
+    object-fit: contain;
 }
 
 .serviciu h3 {
     font-size: 1.25rem;
 }
 
-/* ---------- Pachete (carduri) ---------- */
-
-.card-pachet {
-    border: none;
-    border-radius: 16px;
-    overflow: hidden;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-    transition: transform 0.3s;
+.serviciu p {
+    margin: 12px 0 0 44px;
 }
 
-.card-pachet:hover {
-    transform: translateY(-8px);
+.card-pachet {
+    border: 2px solid var(--culoare-contur);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: none;
+    background-color: var(--culoare-inchisa);
+    color: #c9c6e8;
 }
 
 .card-pachet .card-img-top {
@@ -346,13 +336,12 @@ h1, h2, h3, h4, h5, h6,
 
 .tip-serviciu {
     font-size: 0.9rem;
-    color: var(--culoare-accent);
-    font-weight: 600;
+    color: #c9c6e8;
 }
 
 .card-pachet .card-footer {
     background: none;
-    border-top: 1px dashed var(--bs-border-color);
+    border-top: 1px solid var(--bs-border-color);
 }
 
 .pret {
@@ -360,72 +349,55 @@ h1, h2, h3, h4, h5, h6,
     font-family: "Montserrat", sans-serif;
     font-size: 1.4rem;
     font-weight: 700;
-    color: var(--culoare-principala);
+    color: var(--culoare-accent);
 }
 
 .pret small {
     font-size: 0.85rem;
     font-weight: 500;
-    color: var(--bs-secondary-color);
+    color: #c9c6e8;
 }
 
 .pret del {
     font-size: 1rem;
-    color: var(--bs-secondary-color);
+    color: #c9c6e8;
 }
 
-/* ---------- Portofoliu ---------- */
+.lista-proiecte {
+    max-width: 900px;
+    margin: 0 auto;
+    border-top: 2px solid var(--culoare-contur);
+}
+
+.lista-proiecte > li {
+    border-bottom: 2px solid var(--culoare-contur);
+}
 
 .proiect {
-    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 12px;
     margin: 0;
-    border-radius: 16px;
-    overflow: hidden;
 }
 
 .proiect img {
-    width: 100%;
-    transition: transform 0.5s;
+    flex: 0 0 84px;
+    width: 84px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 8px;
 }
 
-.proiect figcaption {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    padding: 20px;
-    background: linear-gradient(0deg, rgba(91, 75, 219, 0.9), rgba(91, 75, 219, 0));
-    color: #fff;
-    opacity: 0;
-    transition: opacity 0.4s;
+.proiect h3 {
+    font-size: 1.1rem;
+    margin: 0 0 4px;
 }
 
-.proiect figcaption h3 {
-    font-size: 1.3rem;
-    margin-bottom: 0;
+.proiect p {
+    margin: 0;
+    color: var(--culoare-accent);
 }
-
-.proiect figcaption p {
-    margin-bottom: 0;
-}
-
-.proiect:hover img {
-    transform: scale(1.08);
-}
-
-.proiect:hover figcaption {
-    opacity: 1;
-}
-
-/* pe ecrane tactile nu exista hover, așa ca afișam textul mereu */
-@media (hover: none) {
-    .proiect figcaption {
-        opacity: 1;
-    }
-}
-
-/* ---------- Echipa ---------- */
 
 .membru {
     text-align: center;
@@ -436,8 +408,7 @@ h1, h2, h3, h4, h5, h6,
     height: 180px;
     margin-bottom: 15px;
     border-radius: 50%;
-    border: 5px solid var(--bs-body-bg);
-    box-shadow: 0 0 0 3px var(--culoare-accent);
+    border: 2px solid var(--culoare-contur);
     object-fit: cover;
 }
 
@@ -448,10 +419,29 @@ h1, h2, h3, h4, h5, h6,
 
 .membru .rol {
     font-weight: 600;
-    color: var(--culoare-principala);
+    color: var(--culoare-accent);
 }
 
-/* ---------- Cum lucram (pași numerotați) ---------- */
+.statistica {
+    height: 100%;
+    padding: 25px 10px;
+    border: 2px solid var(--culoare-contur);
+    border-radius: 16px;
+    background-color: #fff;
+    box-shadow: 4px 4px 0 var(--culoare-contur);
+}
+
+.statistica .numar {
+    margin-bottom: 0;
+    font-family: "Montserrat", sans-serif;
+    font-size: 2.6rem;
+    font-weight: 800;
+    color: var(--culoare-accent);
+}
+
+.statistica p:last-child {
+    margin-bottom: 0;
+}
 
 .pasi {
     list-style: none;
@@ -461,7 +451,7 @@ h1, h2, h3, h4, h5, h6,
 
 .pasi li {
     position: relative;
-    padding-left: 65px;
+    padding-left: 58px;
     margin-bottom: 20px;
     counter-increment: pas;
 }
@@ -471,15 +461,17 @@ h1, h2, h3, h4, h5, h6,
     position: absolute;
     left: 0;
     top: 0;
-    width: 46px;
-    height: 46px;
-    line-height: 46px;
+    width: 42px;
+    height: 42px;
+    line-height: 38px;
+    border: 2px solid var(--culoare-contur);
     border-radius: 50%;
-    background: var(--gradient);
-    color: #fff;
+    background-color: var(--culoare-accent-deschisa);
+    color: var(--culoare-contur);
     text-align: center;
     font-family: "Montserrat", sans-serif;
     font-weight: 700;
+    box-shadow: 3px 3px 0 var(--culoare-contur);
 }
 
 .pasi h3 {
@@ -491,37 +483,51 @@ h1, h2, h3, h4, h5, h6,
     margin-bottom: 0;
 }
 
-/* ---------- Banda cariere ---------- */
-
-.banda-cariere {
-    padding: 100px 0;
-    background: linear-gradient(rgba(20, 18, 43, 0.8), rgba(20, 18, 43, 0.8)), url("../images/fundal-cariere.jpg") center / cover;
-    color: #fff;
-}
-
-.banda-cariere h2 {
-    font-size: 2.2rem;
-}
-
-/* ---------- Contact ---------- */
-
 .info-contact i {
     margin-right: 8px;
-    color: var(--culoare-principala);
+    color: var(--culoare-accent);
+}
+
+.info-contact a {
+    color: inherit;
 }
 
 .formular {
     padding: 35px;
-    border-radius: 16px;
-    background-color: var(--bs-tertiary-bg);
+    border: 2px solid var(--culoare-contur);
+    border-radius: 18px;
+    background-color: #fff;
+    box-shadow: 5px 5px 0 var(--culoare-contur);
 }
 
-/* intrebari frecvente realizate cu <details> si <summary> */
+.formular .form-control,
+.formular .form-select {
+    border: 2px solid var(--culoare-contur);
+    border-radius: 10px;
+}
+
+.formular .form-control:focus,
+.formular .form-select:focus {
+    border-color: var(--culoare-accent);
+    box-shadow: 0 0 0 0.25rem rgba(185, 79, 36, 0.2);
+}
+
+.formular .form-control:user-invalid,
+.formular .form-select:user-invalid {
+    border-color: var(--bs-danger);
+}
+
+.formular .form-control:user-valid,
+.formular .form-select:user-valid {
+    border-color: var(--bs-success);
+}
+
 .intrebare {
     margin-bottom: 10px;
-    border: 1px solid var(--bs-border-color);
+    border: 1px solid var(--culoare-contur);
     border-radius: 10px;
-    background-color: var(--bs-body-bg);
+    background-color: #fff;
+    overflow: hidden;
 }
 
 .intrebare summary {
@@ -530,13 +536,13 @@ h1, h2, h3, h4, h5, h6,
     cursor: pointer;
 }
 
-.intrebare summary:hover {
-    color: var(--culoare-principala);
+.intrebare summary:hover,
+.intrebare[open] summary {
+    color: var(--culoare-accent);
 }
 
 .intrebare[open] summary {
-    color: var(--culoare-principala);
-    border-bottom: 1px solid var(--bs-border-color);
+    border-bottom: 1px solid var(--culoare-contur);
 }
 
 .intrebare p {
@@ -544,28 +550,28 @@ h1, h2, h3, h4, h5, h6,
     padding: 12px 16px;
 }
 
-/* campurile completate gresit se coloreaza in rosu (doar dupa ce utilizatorul a scris in ele) */
-.formular .form-control:user-invalid {
-    border-color: var(--bs-danger);
-}
-
-.formular .form-control:user-valid {
-    border-color: var(--bs-success);
-}
-
 .nota-formular {
     margin: 15px 0 0;
     font-size: 0.9rem;
-    color: var(--bs-secondary-color);
+    color: #5c5c5c;
 }
 
-/* ---------- Footer ---------- */
+.banda-cariere {
+    padding: 100px 0;
+    margin-bottom: 4rem;
+    background: linear-gradient(rgba(20, 18, 43, 0.8), rgba(20, 18, 43, 0.8)), url("../images/fundal-cariere.jpg") center / cover;
+    color: #fff;
+}
+
+.banda-cariere h2 {
+    font-size: 2.2rem;
+}
 
 .subsol {
     padding: 60px 0 25px;
     background-color: var(--culoare-inchisa);
     color: #c9c6e8;
-    border-top: 5px solid var(--culoare-accent);
+    border-top: 5px solid var(--culoare-accent-deschisa);
 }
 
 .subsol .navbar-brand {
@@ -579,13 +585,13 @@ h1, h2, h3, h4, h5, h6,
     margin-bottom: 1rem;
 }
 
-.subsol a {
+.subsol a:not(.btn):not(.navbar-brand) {
     color: #c9c6e8;
     text-decoration: none;
 }
 
-.subsol a:hover {
-    color: var(--culoare-accent);
+.subsol a:not(.btn):not(.navbar-brand):not([href^="tel:"]):not([href^="mailto:"]):hover {
+    color: var(--culoare-accent-deschisa);
 }
 
 .subsol li {
@@ -597,25 +603,11 @@ h1, h2, h3, h4, h5, h6,
     margin: 30px 0 20px;
 }
 
-.social a {
-    display: inline-block;
-    width: 42px;
-    height: 42px;
-    margin: 0 6px 6px 0;
-    line-height: 42px;
-    text-align: center;
-    border-radius: 50%;
-    background-color: rgba(255, 255, 255, 0.1);
-    font-size: 1.1rem;
-    transition: background-color 0.3s;
+.social {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
 }
-
-.social a:hover {
-    background-color: var(--culoare-principala);
-    color: #fff;
-}
-
-/* ---------- Buton înapoi sus ---------- */
 
 .buton-sus {
     position: fixed;
@@ -624,39 +616,26 @@ h1, h2, h3, h4, h5, h6,
     z-index: 1000;
     width: 46px;
     height: 46px;
-    line-height: 46px;
-    text-align: center;
+    line-height: 42px;
+    border: 2px solid var(--culoare-contur);
     border-radius: 50%;
-    background: var(--gradient);
-    color: #fff;
-    font-size: 1.2rem;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    background-color: var(--culoare-accent-deschisa);
+    color: var(--culoare-contur);
+    text-align: center;
+    box-shadow: 4px 4px 0 var(--culoare-contur);
 }
 
 .buton-sus:hover {
-    color: #fff;
+    color: var(--culoare-contur);
 }
-
-/* ---------- Stil jucaus pentru componentele Bootstrap ---------- */
 
 :root {
     --culoare-contur: #20264a;
     --culoare-galben: #ffe36e;
-    --umbra-jucausa: 5px 5px 0 var(--culoare-contur);
 }
 
 .navbar {
     border-bottom: 3px solid var(--culoare-contur);
-}
-
-.navbar .nav-link {
-    border-radius: 10px;
-    transition: color 0.2s, background-color 0.2s, transform 0.2s;
-}
-
-.navbar .nav-link:hover {
-    background-color: rgba(255, 227, 110, 0.16);
-    transform: translateY(-2px);
 }
 
 .navbar-toggler {
@@ -687,43 +666,12 @@ h1, h2, h3, h4, h5, h6,
 
 .btn:focus-visible,
 .navbar-toggler:focus-visible,
-.form-control:focus-visible,
-.form-select:focus-visible,
+.formular .form-control:focus-visible,
+.formular .form-select:focus-visible,
 .social a:focus-visible,
 .buton-sus:focus-visible {
     outline: 3px solid var(--culoare-accent);
     outline-offset: 3px;
-}
-
-.btn-primary,
-.btn-outline-primary,
-.carousel-caption .btn-outline-primary {
-    --bs-btn-color: var(--culoare-contur);
-    --bs-btn-bg: var(--culoare-galben);
-    --bs-btn-border-color: var(--culoare-contur);
-    --bs-btn-hover-color: var(--culoare-contur);
-    --bs-btn-hover-bg: #ffd44f;
-    --bs-btn-hover-border-color: var(--culoare-contur);
-    --bs-btn-active-color: var(--culoare-contur);
-    --bs-btn-active-bg: #ffd44f;
-    --bs-btn-active-border-color: var(--culoare-contur);
-}
-
-.btn-outline-primary {
-    --bs-btn-bg: var(--culoare-galben);
-}
-
-.banda-cariere .btn-outline-light {
-    --bs-btn-color: var(--culoare-contur);
-    --bs-btn-bg: #fff;
-    --bs-btn-border-color: var(--culoare-contur);
-    --bs-btn-hover-color: var(--culoare-contur);
-    --bs-btn-hover-bg: var(--culoare-galben);
-    --bs-btn-hover-border-color: var(--culoare-contur);
-}
-
-.carousel-caption .btn {
-    color: var(--culoare-contur);
 }
 
 .carousel-indicators span {
@@ -731,110 +679,10 @@ h1, h2, h3, h4, h5, h6,
     background-color: #fff;
 }
 
-.serviciu,
-.statistica,
-.card-pachet,
-.formular,
-.intrebare,
-.proiect {
-    border: 2px solid var(--culoare-contur);
-    border-radius: 18px;
-    box-shadow: var(--umbra-jucausa);
-}
-
-.serviciu,
-.card-pachet {
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.serviciu:hover,
-.card-pachet:hover {
-    transform: translate(-2px, -2px) rotate(-0.4deg);
-    box-shadow: 7px 7px 0 var(--culoare-contur);
-}
-
-.card-pachet {
-    overflow: hidden;
-}
-
-.card-pachet .badge {
-    border: 2px solid var(--culoare-contur);
-    border-radius: 10px;
-    box-shadow: 2px 2px 0 var(--culoare-contur);
-}
-
-.membru img {
-    border: 4px solid var(--culoare-contur);
-    box-shadow: 4px 4px 0 var(--culoare-accent);
-}
-
-.pasi li::before {
-    border: 3px solid var(--culoare-contur);
-    background: var(--culoare-galben);
-    color: var(--culoare-contur);
-    box-shadow: 3px 3px 0 var(--culoare-contur);
-}
-
 .banda-cariere {
     border-top: 4px solid var(--culoare-contur);
     border-bottom: 4px solid var(--culoare-contur);
 }
-
-.formular {
-    background-color: #fffdf3;
-}
-
-.form-control,
-.form-select {
-    border: 2px solid var(--culoare-contur);
-    border-radius: 10px;
-    box-shadow: 2px 2px 0 rgba(32, 38, 74, 0.2);
-}
-
-.form-control:focus,
-.form-select:focus {
-    border-color: var(--culoare-principala);
-    box-shadow: 3px 3px 0 rgba(91, 75, 219, 0.25);
-}
-
-.intrebare {
-    overflow: hidden;
-}
-
-.intrebare summary {
-    background-color: #fffdf3;
-}
-
-.intrebare[open] summary {
-    border-bottom: 2px dashed var(--culoare-contur);
-}
-
-.social a {
-    border: 2px solid var(--culoare-contur);
-    box-shadow: 3px 3px 0 var(--culoare-contur);
-    transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.15s ease;
-}
-
-.social a:hover {
-    transform: translate(2px, 2px) rotate(-6deg);
-    box-shadow: 1px 1px 0 var(--culoare-contur);
-}
-
-.buton-sus {
-    border: 2px solid var(--culoare-contur);
-    background: var(--culoare-galben);
-    color: var(--culoare-contur);
-    box-shadow: 4px 4px 0 var(--culoare-contur);
-    transition: transform 0.15s ease, box-shadow 0.15s ease;
-}
-
-.buton-sus:hover {
-    color: var(--culoare-contur);
-    transform: translate(2px, 2px);
-    box-shadow: 2px 2px 0 var(--culoare-contur);
-}
-
-/* ---------- Responsive ---------- */
 
 @media (max-width: 991px) {
     #meniuPrincipal {
@@ -878,4 +726,5 @@ h1, h2, h3, h4, h5, h6,
     .formular {
         padding: 20px;
     }
+
 }
