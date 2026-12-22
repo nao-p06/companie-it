@@ -1,5 +1,5 @@
 /* =========================================================
-   NovaCod – stiluri proprii
+   CodeNest – stiluri proprii
    Culorile principale sunt definite o singura data, mai jos.
    ========================================================= */
    /*variabile globale*/
@@ -91,7 +91,7 @@ h1, h2, h3, h4, h5, h6,
 
 /* ---------- Carusel ---------- */
 
-#caruselNovaCod .carousel-inner {
+#caruselCodeNest .carousel-inner {
     background-color: var(--culoare-inchisa);
     height: 100vh;
     min-height: 500px;
@@ -103,7 +103,7 @@ h1, h2, h3, h4, h5, h6,
    Fiecare apare pe rand prin animatia "schimbaSlide":
    5 slide-uri x 5 secunde = 25 de secunde pentru un ciclu complet.
 */
-#caruselNovaCod .carousel-item {
+#caruselCodeNest .carousel-item {
     display: block;
     position: absolute;
     top: 0;
@@ -116,23 +116,23 @@ h1, h2, h3, h4, h5, h6,
 }
 
 /* primul slide porneste direct vizibil (intarziere negativa = animatia e deja inceputa) */
-#caruselNovaCod .carousel-item:nth-child(1) {
+#caruselCodeNest .carousel-item:nth-child(1) {
     animation-delay: -1s;
 }
 
-#caruselNovaCod .carousel-item:nth-child(2) {
+#caruselCodeNest .carousel-item:nth-child(2) {
     animation-delay: 4s;
 }
 
-#caruselNovaCod .carousel-item:nth-child(3) {
+#caruselCodeNest .carousel-item:nth-child(3) {
     animation-delay: 9s;
 }
 
-#caruselNovaCod .carousel-item:nth-child(4) {
+#caruselCodeNest .carousel-item:nth-child(4) {
     animation-delay: 14s;
 }
 
-#caruselNovaCod .carousel-item:nth-child(5) {
+#caruselCodeNest .carousel-item:nth-child(5) {
     animation-delay: 19s;
 }
 
@@ -161,25 +161,25 @@ h1, h2, h3, h4, h5, h6,
 }
 
 /* cand tii mouse-ul pe carusel, animatia se opreste */
-#caruselNovaCod:hover .carousel-item,
-#caruselNovaCod:hover .carousel-indicators span {
+#caruselCodeNest:hover .carousel-item,
+#caruselCodeNest:hover .carousel-indicators span {
     animation-play-state: paused;
 }
 
-#caruselNovaCod .carousel-item img {
+#caruselCodeNest .carousel-item img {
     height: 100%;
     object-fit: cover;
 }
 
 /* strat întunecat peste imagine, ca textul sa fie lizibil */
-#caruselNovaCod .carousel-item::after {
+#caruselCodeNest .carousel-item::after {
     content: "";
     position: absolute;
     inset: 0;
     background: linear-gradient(90deg, rgba(20, 18, 43, 0.9) 0%, rgba(20, 18, 43, 0.4) 70%, rgba(20, 18, 43, 0.1) 100%);
 }
 
-#caruselNovaCod .carousel-caption {
+#caruselCodeNest .carousel-caption {
     z-index: 2;
     top: 50%;
     bottom: auto;
@@ -190,14 +190,14 @@ h1, h2, h3, h4, h5, h6,
     text-align: left;
 }
 
-#caruselNovaCod .carousel-caption h1,
-#caruselNovaCod .carousel-caption h2 {
+#caruselCodeNest .carousel-caption h1,
+#caruselCodeNest .carousel-caption h2 {
     font-size: 3rem;
     font-weight: 800;
     margin-bottom: 1rem;
 }
 
-#caruselNovaCod .carousel-caption p {
+#caruselCodeNest .carousel-caption p {
     font-size: 1.2rem;
     margin-bottom: 1.8rem;
 }
@@ -213,12 +213,12 @@ h1, h2, h3, h4, h5, h6,
 }
 
 /* indicatori sub forma de linii, colorati pe rand odata cu slide-urile */
-#caruselNovaCod .carousel-indicators {
+#caruselCodeNest .carousel-indicators {
     z-index: 3;
     gap: 8px;
 }
 
-#caruselNovaCod .carousel-indicators span {
+#caruselCodeNest .carousel-indicators span {
     width: 40px;
     height: 5px;
     border-radius: 5px;
@@ -226,23 +226,23 @@ h1, h2, h3, h4, h5, h6,
     animation: indicatorActiv 25s infinite;
 }
 
-#caruselNovaCod .carousel-indicators span:nth-child(1) {
+#caruselCodeNest .carousel-indicators span:nth-child(1) {
     animation-delay: -1s;
 }
 
-#caruselNovaCod .carousel-indicators span:nth-child(2) {
+#caruselCodeNest .carousel-indicators span:nth-child(2) {
     animation-delay: 4s;
 }
 
-#caruselNovaCod .carousel-indicators span:nth-child(3) {
+#caruselCodeNest .carousel-indicators span:nth-child(3) {
     animation-delay: 9s;
 }
 
-#caruselNovaCod .carousel-indicators span:nth-child(4) {
+#caruselCodeNest .carousel-indicators span:nth-child(4) {
     animation-delay: 14s;
 }
 
-#caruselNovaCod .carousel-indicators span:nth-child(5) {
+#caruselCodeNest .carousel-indicators span:nth-child(5) {
     animation-delay: 19s;
 }
 
@@ -272,54 +272,6 @@ h1, h2, h3, h4, h5, h6,
 
 .imagine-despre {
     position: relative;
-}
-
-.terminal {
-    position: absolute;
-    left: -30px;
-    bottom: -40px;
-    width: 290px;
-    padding: 12px 16px;
-    border-radius: 12px;
-    background-color: #1e1b3a;
-    color: #fff;
-    font-family: "Courier New", monospace;
-    font-size: 0.85rem;
-}
-
-.terminal p {
-    margin-bottom: 4px;
-}
-
-.terminal-bara {
-    margin-bottom: 8px;
-}
-
-.terminal-bara span {
-    display: inline-block;
-    width: 11px;
-    height: 11px;
-    margin-right: 4px;
-    border-radius: 50%;
-    background-color: #ff5f56;
-}
-
-.terminal-bara span:nth-child(2) {
-    background-color: #ffbd2e;
-}
-
-.terminal-bara span:nth-child(3) {
-    background-color: #27c93f;
-}
-
-.cursor {
-    animation: clipire 1s infinite;
-}
-
-@keyframes clipire {
-    50% {
-        opacity: 0;
-    }
 }
 
 .statistica {
@@ -889,8 +841,8 @@ h1, h2, h3, h4, h5, h6,
         background-color: var(--culoare-inchisa);
     }
 
-    #caruselNovaCod .carousel-caption h1,
-    #caruselNovaCod .carousel-caption h2 {
+    #caruselCodeNest .carousel-caption h1,
+    #caruselCodeNest .carousel-caption h2 {
         font-size: 2.2rem;
     }
 }
@@ -905,21 +857,21 @@ h1, h2, h3, h4, h5, h6,
         font-size: 1.7rem;
     }
 
-    #caruselNovaCod .carousel-inner {
+    #caruselCodeNest .carousel-inner {
         min-height: 560px;
     }
 
-    #caruselNovaCod .carousel-caption {
+    #caruselCodeNest .carousel-caption {
         left: 8%;
         right: 8%;
     }
 
-    #caruselNovaCod .carousel-caption h1,
-    #caruselNovaCod .carousel-caption h2 {
+    #caruselCodeNest .carousel-caption h1,
+    #caruselCodeNest .carousel-caption h2 {
         font-size: 1.7rem;
     }
 
-    #caruselNovaCod .carousel-caption p {
+    #caruselCodeNest .carousel-caption p {
         font-size: 1rem;
     }
 

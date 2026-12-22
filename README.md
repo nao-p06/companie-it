@@ -1,4 +1,4 @@
-# NovaCod - site de prezentare pentru un start-up IT
+# CodeNest - site de prezentare pentru un start-up IT
 
 Proiect realizat pentru laboratorul **L#3: Bootstrap**. Este o pagina de tip *one-page* care prezinta
 o companie IT fictiva, construita cu **Bootstrap 5.3** si resursele din arhiva "Start-up IT".
